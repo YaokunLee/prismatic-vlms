@@ -1,0 +1,36 @@
+{
+  "os": "macOS-15.5-arm64-arm-64bit",
+  "python": "CPython 3.10.19",
+  "startedAt": "2025-11-29T09:51:23.628441Z",
+  "program": "prismatic/training/learn/wandb_quickstart.ipynb",
+  "codePath": "prismatic/training/learn/wandb_quickstart.ipynb",
+  "git": {
+    "remote": "https://github.com/TRI-ML/prismatic-vlms.git",
+    "commit": "255853ea618d99f770702c8b87e7d6cfeb8f5e65"
+  },
+  "email": "liyaokunliyk@gmail.com",
+  "root": "/Users/mac/Myfiles/AIRobots/projects/prismatic-vlms/prismatic/training/learn",
+  "host": "macdeMacBook-Air.local",
+  "executable": "/Users/mac/Myfiles/python-env/conda/envs/openvla/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "494384795648",
+      "used": "415816413184"
+    }
+  },
+  "memory": {
+    "total": "17179869184"
+  },
+  "apple": {
+    "name": "Apple M3",
+    "ecpuCores": 4,
+    "pcpuCores": 4,
+    "gpuCores": 10,
+    "memoryGb": 16,
+    "swapTotalBytes": "13958643712",
+    "ramTotalBytes": "17179869184"
+  },
+  "writerId": "63272661qib7lwv6fr3lnoj35e96mr1w"
+}

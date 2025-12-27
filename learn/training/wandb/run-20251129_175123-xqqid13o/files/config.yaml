@@ -1,0 +1,54 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            63272661qib7lwv6fr3lnoj35e96mr1w:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 10
+                    memoryGb: 16
+                    name: Apple M3
+                    pcpuCores: 4
+                    ramTotalBytes: "17179869184"
+                    swapTotalBytes: "13958643712"
+                codePath: prismatic/training/learn/wandb_quickstart.ipynb
+                cpu_count: 8
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "415816413184"
+                email: liyaokunliyk@gmail.com
+                executable: /Users/mac/Myfiles/python-env/conda/envs/openvla/bin/python
+                git:
+                    commit: 255853ea618d99f770702c8b87e7d6cfeb8f5e65
+                    remote: https://github.com/TRI-ML/prismatic-vlms.git
+                host: macdeMacBook-Air.local
+                memory:
+                    total: "17179869184"
+                os: macOS-15.5-arm64-arm-64bit
+                program: prismatic/training/learn/wandb_quickstart.ipynb
+                python: CPython 3.10.19
+                root: /Users/mac/Myfiles/AIRobots/projects/prismatic-vlms/prismatic/training/learn
+                startedAt: "2025-11-29T09:51:23.628441Z"
+                writerId: 63272661qib7lwv6fr3lnoj35e96mr1w
+        m: []
+        python_version: 3.10.19
+        t:
+            "3":
+                - 2
+                - 13
+                - 16
+                - 61
+            "4": 3.10.19
+            "5": 0.23.0
+            "8":
+                - 1
+            "12": 0.23.0
+            "13": darwin-arm64
+batch_size:
+    value: 32
+learning_rate:
+    value: 0.0002
+model:
+    value: toy-net
